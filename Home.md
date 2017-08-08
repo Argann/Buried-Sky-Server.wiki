@@ -8,7 +8,7 @@ Si vous êtes plus intéressés par le développement du client de jeu, vous pou
 
 Il y a actuellement deux façons d'installer le serveur de **Buried Sky** ayant chacune leur propre guide : 
 
-- [Guide d'installation Docker](Accueil)
+- [Guide d'installation Docker](Guide-d'installation-Docker)
 - [Guide d'installation manuelle](#)
 
 ## Documentation des sources
