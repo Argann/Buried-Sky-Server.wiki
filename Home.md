@@ -11,12 +11,12 @@ Il y a actuellement deux façons d'installer le serveur de **Buried Sky** ayant 
 - [Guide d'installation Docker](Guide-d'installation-Docker)
 - [Guide d'installation manuelle](Guide-d'installation-manuelle)
 
-## Documentation des sources
+## Documentation
 
-Si vous voulez essayer de développer une fonctionnalité pour le serveur de **Buried Sky**, vous pouvez suivre ces différents liens : 
+Si vous voulez essayer de développer une fonctionnalité pour le serveur de **Buried Sky**, les liens suivants vous mèneront vers les différentes parties de la _documentation_.
 
-- [Quick Start](#)
-- [Références Modèles](#)
-- [Références Routes](#)
-- [Références Utilitaires](#)
-- [Références Assets](#)
+1. [Présentation](#)
+2. [Références Modèles](#)
+3. [Références Routes](#)
+4. [Références Utilitaires](#)
+5. [Références Assets](#)
