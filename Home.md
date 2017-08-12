@@ -15,7 +15,7 @@ Il y a actuellement deux façons d'installer le serveur de **Buried Sky** ayant 
 
 Si vous voulez essayer de développer une fonctionnalité pour le serveur de **Buried Sky**, les liens suivants vous mèneront vers les différentes parties de la _documentation_.
 
-1. [Présentation](Presentation)
+1. [Présentation](Présentation)
 2. [Références Modèles](Ref-Modeles)
 3. [Références Routes](Ref_Routes)
 4. [Références Utilitaires](Ref_Utils)
