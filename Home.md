@@ -13,7 +13,7 @@ Si vous voulez essayer de développer une fonctionnalité pour le serveur de **B
 
 1. [Présentation](1.-Présentation)
 2. [Installation](2.-Installation)
-3. [Structure du projet](Structure)
+3. [Structure du projet](3.-Structure-du-projet)
 3. [Références Modèles](Ref-Modeles)
 4. [Références Routes](Ref_Routes)
 5. [Références Utilitaires](Ref_Utils)
