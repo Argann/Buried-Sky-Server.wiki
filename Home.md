@@ -1,3 +1,6 @@
+| [ ➡️ 1. Présentation ](1.-Présentation)
+| -- |
+
 # Buried Sky Server - Accueil
 
 Dans ce wiki technique, vous allez pouvoir retrouver toutes les informations nécessaire à l'installation, ainsi qu'au développement du serveur de jeu de **Buried Sky**.
