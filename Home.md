@@ -8,7 +8,7 @@ Si vous êtes plus intéressés par le développement du client de jeu, vous pou
 
 Si vous voulez essayer de développer une fonctionnalité pour le serveur de **Buried Sky**, les liens suivants vous mèneront vers les différentes parties de la _documentation_.
 
-1. [Présentation](Présentation)
+1. [Présentation](1.-Présentation)
 2. [Installation](Installation)
 3. [Structure du projet](Structure)
 3. [Références Modèles](Ref-Modeles)
