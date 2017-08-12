@@ -3,8 +3,6 @@
 
 # 1. Présentation du Projet
 
-## 1.1 Buried Sky, c'est quoi ?
-
 > **Buried Sky** est un _jeu de rôle_, _tactique_ et _compétitif_.
 
 C'est un **jeu de rôle**, car les joueurs se battent en duel, incarnant des équipes de 5 unités, plus un commandant, ayant chacun leurs propres caractéristiques, équipements et compétences.
